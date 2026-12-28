@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Scrambler_descrambler_PRBS.srcs/sources_1/new/prbs_add_scrambler.vhd" \
+"../../../../Scrambler_descrambler_PRBS.srcs/sim_1/new/tb_prbs_1.vhd" \
+
+# Do not sort compile order
+nosort

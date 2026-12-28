@@ -1,0 +1,5 @@
+Time resolution is 1 ps
+Note: Test 1 PASS: data_out = PRBS-7 chuan (FE 04 18 51 E4 59 D4 FA)
+Time: 676 ns  Iteration: 0  Process: /tb_simple/stim  File: C:/Users/User/Documents/thucTapCoSo/Scrambler_descrambler_PRBS/Scrambler_descrambler_PRBS.srcs/sim_1/new/tb_prbs_1.vhd
+Note: Test 2 PASS: data_rec = data_in, 0 loi
+Time: 1986 ns  Iteration: 0  Process: /tb_simple/stim  File: C:/Users/User/Documents/thucTapCoSo/Scrambler_descrambler_PRBS/Scrambler_descrambler_PRBS.srcs/sim_1/new/tb_prbs_1.vhd
