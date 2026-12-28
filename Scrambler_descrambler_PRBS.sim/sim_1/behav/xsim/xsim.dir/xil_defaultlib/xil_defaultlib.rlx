@@ -1,0 +1,12 @@
+0.7
+2020.2
+Oct 14 2022
+05:20:55
+C:/Users/User/Documents/thucTapCoSo/Scrambler_descrambler_PRBS/Scrambler_descrambler_PRBS.srcs/sim_1/new/tb_prbs.vhd,1793596229,vhdl,,,,tb_prbs,,,,,,,,
+C:/Users/User/Documents/thucTapCoSo/Scrambler_descrambler_PRBS/Scrambler_descrambler_PRBS.srcs/sim_1/new/tb_prbs_1.vhd,1796952630,vhdl,,,,tb_simple,,,,,,,,
+C:/Users/User/Documents/thucTapCoSo/Scrambler_descrambler_PRBS/Scrambler_descrambler_PRBS.srcs/sim_1/new/tb_prbs_core.vhd,1796951857,vhdl,,,,tb_prbs_core,,,,,,,,
+C:/Users/User/Documents/thucTapCoSo/Scrambler_descrambler_PRBS/Scrambler_descrambler_PRBS.srcs/sim_1/new/tb_prbs_top.vhd,1796951873,vhdl,,,,tb_prbs_top,,,,,,,,
+C:/Users/User/Documents/thucTapCoSo/Scrambler_descrambler_PRBS/Scrambler_descrambler_PRBS.srcs/sources_1/new/prbs7_scrambler.vhd,1793596078,vhdl,C:/Users/User/Documents/thucTapCoSo/Scrambler_descrambler_PRBS/Scrambler_descrambler_PRBS.srcs/sim_1/new/tb_prbs.vhd,,,prbs7_scrambler,,,,,,,,
+C:/Users/User/Documents/thucTapCoSo/Scrambler_descrambler_PRBS/Scrambler_descrambler_PRBS.srcs/sources_1/new/prbs_add_scrambler.vhd,1796951717,vhdl,C:/Users/User/Documents/thucTapCoSo/Scrambler_descrambler_PRBS/Scrambler_descrambler_PRBS.srcs/sim_1/new/tb_prbs_1.vhd,,,prbs_add_scrambler,,,,,,,,
+C:/Users/User/Documents/thucTapCoSo/Scrambler_descrambler_PRBS/Scrambler_descrambler_PRBS.srcs/sources_1/new/prbs_ss_scrambler.vhd,1796951733,vhdl,C:/Users/User/Documents/thucTapCoSo/Scrambler_descrambler_PRBS/Scrambler_descrambler_PRBS.srcs/sources_1/new/prbs_top.vhd,,,prbs_ss_scrambler,,,,,,,,
+C:/Users/User/Documents/thucTapCoSo/Scrambler_descrambler_PRBS/Scrambler_descrambler_PRBS.srcs/sources_1/new/prbs_top.vhd,1796951697,vhdl,C:/Users/User/Documents/thucTapCoSo/Scrambler_descrambler_PRBS/Scrambler_descrambler_PRBS.srcs/sim_1/new/tb_prbs_top.vhd,,,prbs_top,,,,,,,,
